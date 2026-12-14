@@ -12,19 +12,20 @@ Weidel: blond, dunkelblauer Anzug, rosa Einstecktuch. Lanz: grauhaarig, dunkler 
 - c03, c04, c05, c06: Weidel in Nah- oder Halbtotale. c05 endet in einer Totale mit Einspielbild.
 - c07: beginnt mit Reaktionsschnitt auf Frederik Schindler, Ton ist Weidel (Label „Es spricht: Alice Weidel“), danach Weidel.
 - c08 (1204,9 bis 1211,5 s): Lanz in Nahaufnahme.
-- c09 (977,1 bis 983,7 s): Weidel, Label „Es spricht: Alice Weidel“.
+- c09 (977,1 bis 989,45 s, Prüfbericht Runde 2 verlängert): Weidel, Label „Es spricht: Alice Weidel“ über die ganze Länge (0,1 bis 12,2 s).
 - c01, 888,89 bis 890,01 s „Ich habe keine Zahl genannt, Herr Lanz.“: Weidel (Anrede „Herr Lanz“), Label im Film 0:05,6 bis 0:06,75
   „Es spricht: Alice Weidel“ (am Film geprüft 14.12., Bildstreifen qa\sicht\label_c01_pb1.jpg).
-- 910 bis 916 s (Economist-Einspieler, „siebenstellig … roughly four“): Bild ist die ZDF-Tafel
+- 910 bis 916 s: „Dass wir da schon siebenstellig sind, das habe ich gesagt, genau“ spricht Weidel live im Studio (Frauenstimme,
+  Prüfbericht Runde 3, Hinweis 1); „Roughly four, ungefähr vier“ kommt aus dem Economist-Einspieler. Bild ist die ZDF-Tafel
   „Aus bildrechtlichen Gründen dürfen wir den folgenden Beitrag nicht zeigen“. Deshalb kein Clip, nur im Sprechertext wiedergegeben.
 - 1880,7 s „260.000 aktuell sind keine 4 Millionen.“: Überlappung, im Bild spricht Weidel, Sprecher nicht sicher. Nicht verwendet.
 
 **Urteilsstufen:** STIMMT / STIMMT IM KERN (Punkt) / HALB WAHR (kein Punkt) / STIMMT NICHT / NICHT BELEGBAR.
 **Maßstab (Leiter-Entscheid 14.12.2026, kanalweit):** Eine Zahl liegt im Kern richtig, wenn sie höchstens 12 % von der Primärzahl zum
-Sendungszeitpunkt abweicht. Bei mehreren Zahlen in einer Aussage zählt die schlechteste. Bei mehrdeutigen Begriffen gilt die für den Sprecher
-günstigste vertretbare Lesart, wenn sie im Film offen gesagt wird. Ein Punkt nur für STIMMT und STIMMT IM KERN.
+Sendungszeitpunkt abweicht. Bei mehreren Zahlen in einer Aussage zählt die schlechteste. Wie eine Zahl gemeint ist, richtet sich nach dem, was
+der Sprecher im selben Atemzug selbst sagt (Leiter-Entscheid Prüfbericht Runde 2; im Film gesprochen und als Karte). Ein Punkt nur für STIMMT und STIMMT IM KERN.
 
-**Endstand: Weidel 2 : Lanz 0** (Runde 2 und 4 Weidel; Runde 1 halb wahr, Runde 3 stimmt nicht, Runde 5 nicht belegbar). Im Film gesagt:
+**Endstand: Weidel 1 : Lanz 0** (Runde 4 stimmt; Runde 1 und 2 halb wahr, Runde 3 stimmt nicht, Runde 5 nicht belegbar). Im Film gesagt:
 Punkte gibt es nur für Prüfbares, Weidels Gesamtbild „Illegale werden nicht abgeschoben“ bleibt falsch.
 
 ---
@@ -34,7 +35,7 @@ Lanz: „Sie sagten kürzlich, das sind schon noch ein paar mehr Millionen. Wir 
 Weidel: „Ich habe keine Zahl genannt, Herr Lanz.“ Lanz: „Ich kenne die Zahl, vier Millionen kenne ich von Ihnen. […] Stimmt die nicht, die Zahl?“
 Weidel: „Ich würde das nicht an einer konkreten Zahl festmachen, weil wir müssen erstmal eine Bestandsaufnahme machen.“
 Kontext davor (868,3 bis 882,4 s): Lanz zitiert Chrupalla, erst 240.000 Ausreisepflichtige, dann 2,4 Millionen.
-Kontext danach (910,4 bis 916,1 s, Einspieler): Weidel „Dass wir da schon siebenstellig sind, das habe ich gesagt, genau. Roughly four, ungefähr vier.“
+Kontext danach (910,4 bis 916,1 s): Weidel live „Dass wir da schon siebenstellig sind, das habe ich gesagt, genau.“ Einspieler: „Roughly four, ungefähr vier.“ Im Film getrennt (VO und Karte: „Weidel bestätigt im Studio … Im Einspieler heißt es …“).
 „Ungefähr vier“ ist die vom ZDF gesendete Übersetzung des Economist-Interviews („four to five million, four roughly“). Laut Weidels eigener
 Aufzählung in Runde 2 meinen die vier Millionen Syrer, Ukrainer und Afghanen zusammen; amtlich sind das 915.840 + rund 1,33 Mio. + 449.780
 = rund 2,7 Mio. (Kachel „IHRE DREI GRUPPEN: 2,7 MIO.“).
@@ -43,7 +44,9 @@ Aufzählung in Runde 2 meinen die vier Millionen Syrer, Ukrainer und Afghanen zu
 **Zitat (c02, 1186,97 bis 1204,67 s):** „Wir haben 260.000, 40.000, je nachdem, ausreisepflichtige Menschen, die ein Verfahren
 durchlaufen haben, abgelehnt worden sind, von denen eine große Zahl geduldet ist. Also wenn man es verengt, dann würde man sagen,
 ungefähr 50.000 sind tatsächlich unmittelbar ausreisepflichtig.“ (beide Transkripte: „260.000, 40.000, je nachdem“; vermutlich
-Selbstkorrektur 260 oder 240 Tausend.)
+Selbstkorrektur 260 oder 240 Tausend.) Gewertet sind die 50.000 (−16 %). Die 40.000 nennt Lanz im selben Atemzug als Variante der 260.000 („260.000, 40.000, je nachdem,
+ausreisepflichtige Menschen“); nach der Atemzug-Regel lassen sie sich keiner Gruppe sicher zuordnen und werden nicht gewertet
+(Prüfbericht Runde 3, Mangel R3-1; Satz und Karte gestrichen).
 **Kontext davor:** Lanz „Nochmal, wie machen Sie das? Wenn wir da mal vorne anfangen.“ **Danach (c08):** „Und der deutsche Staat tut sich,
 wie alle anderen europäischen Länder, wahnsinnig schwer, die Menschen in ein Flugzeug zu setzen und den wohin zu schicken.“
 
@@ -60,12 +63,14 @@ Zahl → HALB WAHR. Im Film fair gesagt: 260.000 stimmt. (Der Sekundärwert Ende
 **Fairness:** Die Fragesteller (Linke) schreiben in der Vorbemerkung, AZR-Angaben zu Ausreisepflichtigen seien teils überhöht;
 die Zahl ist also eher Obergrenze.
 
-## Runde 2: Weidel, ihre Gruppen. STIMMT IM KERN, Punkt Weidel
+## Runde 2: Weidel, ihre Gruppen. HALB WAHR, kein Punkt
 **Zitate:**
 - c03 (918,97 bis 930,79 s): „Ja, wir haben viele, also wenn Sie es ungefähr hochrechnen, also wir haben ungefähr 900.000 Syrer im Land,
   teilweise ja auch schon eingebürgert.“
-- c09 (977,17 bis 983,67 s): „Das ist eine Kategorie. Das sind ungefähr 240.000. 50.000, manche sagen 60.000.“ (direkt nach
-  „Duldungsstatus“; gewertet in der für Weidel günstigeren Lesart „alle Ausreisepflichtigen“, im Film offen gesagt)
+- c09 (977,17 bis 989,45 s): „Das ist eine Kategorie. Das sind ungefähr 240.000. 50.000, manche sagen 60.000. Und dann die Kategorie,
+  ja gut, Ausreisepflichtige. Das ist dann nochmal eine überschneidende Kategorie.“ (direkt nach „Duldungsstatus“; die
+  Ausreisepflichtigen nennt sie danach als weitere Kategorie, 983,8 bis 988,9 s. Leiter-Entscheid Prüfbericht Runde 2: strenge Lesart,
+  die 240.000 meinen Geduldete.)
 - 995 bis 1010 s: „Bei den Ukrainern ist das noch nicht der Fall, weil dieser schreckliche Krieg immer weiter geht. […]
   Gut, in der Kategorie haben wir 1,2 bis 1,3 Millionen Ukrainer.“
 - c04 (1025,79 bis 1031,63 s): „Also kann man die Leute auch wieder zurückfliegen. Das sind ungefähr eine halbe Million, über eine halbe Million.“ (Afghanen)
@@ -87,8 +92,9 @@ die Zahl ist also eher Obergrenze.
 
 **Abweichung (Stand 10.12.2026, jüngste Primärzahl):** Syrer 900.000 zu 915.840 = −1,7 %. Ukrainer 1,2 bis 1,3 Mio. zu rund 1,33 Mio. =
 −2,3 % (günstigste Lesart 1,3). Afghanen „über eine halbe Million“ zu 449.780 = +11,2 % (jüngste amtliche Zahl Ende 2025; AZR-Wert
-30.06.2026 nicht gefunden). 240.000 als Ausreisepflichtige zu 258.845 = −7,3 % (als Geduldete wären es +20 %, nicht gewertet);
-„manche sagen 60.000“ zu 59.574 ohne Duldung = +0,7 %. Schlechteste Zahl +11,2 % ≤ 12 % → STIMMT IM KERN.
+30.06.2026 nicht gefunden). 240.000 als Geduldete zu 199.271 = +20,4 % (Lesart nach ihrem eigenen Folgesatz;
+als alle Ausreisepflichtigen wären es −7,3 %, nicht gewertet); „manche sagen 60.000“ zu 59.574 ohne Duldung = +0,7 %. Schlechteste Zahl +20,4 % > 12 % → HALB WAHR
+(Syrer, Ukrainer, Afghanen und die 60.000 passen, die 240.000 nicht; im Film fair gesagt: „Die meisten passen“).
 Summe Syrer + Ukrainer + Afghanen rund 2,7 Mio., davon nur ein kleiner Teil ausreisepflichtig.
 **Fairness:** Weidel sagt selbst, bei Ukrainern sei der Fluchtgrund nicht entfallen. Gesprochen.
 
@@ -103,12 +109,13 @@ umgesetzt, Illegale werden nicht abgeschoben, Asyl ist ein Aufenthaltsrecht auf 
 - BT-Drs. 21/7637 (17.08.2026), PDF-S. 2: „Im ersten Halbjahr 2026 wurden 9.663 Abschiebungen vollzogen.“ → `abschieb_2026.png`
 - Widerruf Syrer: BT-Drs. 21/7816, PDF-S. 6 bis 7, Tabelle „Entscheidungen über Widerrufe und Rücknahmen“ Jan. bis Juni 2026:
   Entscheidungen gesamt 8.306, davon 1.937 Widerruf/Rücknahme; Juni 2026: 1.299 Entscheidungen, 3 + 261 + 395 + 81 = 740 Widerrufe (57 %),
-  559 kein Widerruf → `widerruf_juni.png`. 17.189 Widerrufsprüfverfahren anhängig (30.06.2026).
+  559 kein Widerruf → `widerruf_juni.png`. Im Film: Tafel „8.306 Prüfentscheidungen, davon 1.937 Widerrufe (Jan. bis Juni 2026)“,
+  gesprochen „über das Halbjahr knapp jeder vierte Fall (23 %), im Juni mehr als die Hälfte (57 %)“, Karte mit Quelle 21/7816, S. 7. 17.189 Widerrufsprüfverfahren anhängig (30.06.2026).
 
 **Bewertung:** Der Kern „Illegale werden nicht abgeschoben“, verbunden mit „Zustand der Rechtlosigkeit“, ist falsch: Es wird abgeschoben,
 über 20.000 im Jahr → STIMMT NICHT (Urteilskasten stützt sich ausdrücklich auf diesen Kern).
-**Gegenargument (gesprochen, für Weidel):** Gemessen an rund 259.000 Ausreisepflichtigen nicht einmal jeder Zehnte; Rückgang im ersten
-Halbjahr 2026. Lanz selbst (c08): der Staat tut sich „wahnsinnig schwer“. Und „Asyl ist ein Aufenthaltsrecht auf Zeit“ stimmt (Widerrufe steigen).
+**Gegenargument (gesprochen, für Weidel):** Gemessen an rund 259.000 Ausreisepflichtigen nicht einmal jeder Zehnte. (Der frühere Vergleich
+„weniger als ein Jahr davor“ ist gestrichen, kein Beleg für das erste Halbjahr 2025; Prüfbericht Runde 3, R3-3.) Lanz selbst (c08): der Staat tut sich „wahnsinnig schwer“. Und „Asyl ist ein Aufenthaltsrecht auf Zeit“ stimmt (Widerrufe steigen).
 
 ## Runde 4: Weidel, Entwicklungshilfe für Syrien. STIMMT, Punkt Weidel
 **Zitat (c06, 1033,77 bis 1043,43 s):** „Eine Million Syrer haben wir in unseren Landesgrenzen. Auch dort wird kräftig gefördert von der
